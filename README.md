@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://i.ibb.co/dJrQJWXd/site-1-hero-4k.png" alt="Platinum+ Optimizer Website Hero" width="840">
+  <img src="https://i.ibb.co/Kx2KjRyj/site-1-hero-4k.jpg" alt="Platinum+ Optimizer Website Hero" width="840">
 </p>
 
 Official landing page and edge delivery endpoint for **Platinum+ Optimizer v10.0 & Toolbox v2.0**. Built as a zero-framework, fully self-hosted static site deployed on **Cloudflare Workers Static Assets**, paired with a lightweight Worker (`src/worker.js`) that serves `PLATINUM.ps1` and tracks anonymous visit and download counts using a SQLite-backed Durable Object.
@@ -49,7 +49,7 @@ Official landing page and edge delivery endpoint for **Platinum+ Optimizer v10.0
 
 ### Interactive 5-Step Showcase
 <p align="center">
-  <img src="https://i.ibb.co/s93Lmb2V/site-5-preview-4k.png" alt="Platinum+ Optimizer Website Showcase Preview" width="840">
+  <img src="https://i.ibb.co/dstqg6qy/site-5-preview-4k.jpg" alt="Platinum+ Optimizer Website Showcase Preview" width="840">
 </p>
 
 ---
