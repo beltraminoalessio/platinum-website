@@ -1,11 +1,11 @@
 # Platinum+ Optimizer — Website
 
 <p align="center">
-  <a href="https://platinum.optimizer.workers.dev"><img src="https://img.shields.io/badge/Website-platinum.optimizer.workers.dev-007ec6?style=for-the-badge" alt="Live Website"></a>
-  <a href="https://platinum.optimizer.workers.dev"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fplatinum.optimizer.workers.dev%2Fstats%2Fvisits%2Fbadge&style=for-the-badge" alt="Website Visits"></a>
-  <a href="https://platinum.optimizer.workers.dev"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fplatinum.optimizer.workers.dev%2Fstats%2Fbadge&style=for-the-badge" alt="Direct and iex Downloads"></a>
-  <a href="https://sourceforge.net/projects/platinum-optimizer/"><img src="https://img.shields.io/sourceforge/dt/platinum-optimizer?style=for-the-badge&logo=sourceforge&logoColor=white&label=SourceForge%20Downloads&color=3fb950" alt="SourceForge Downloads"></a>
-  <a href="https://discord.com/invite/rMZPgAJvPF"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdiscord.com%2Fapi%2Fv10%2Finvites%2FrMZPgAJvPF%3Fwith_counts%3Dtrue&query=%24.approximate_member_count&suffix=%20members&label=Discord%20Channel&logo=discord&logoColor=white&color=5865F2&style=for-the-badge" alt="Discord Channel"></a>
+  <a href="https://platinum.optimizer.workers.dev"><img src="https://img.shields.io/badge/Website-platinum.optimizer.workers.dev-161616?style=flat-square&labelColor=0c0c0c" alt="Live Website"></a>
+  <a href="https://platinum.optimizer.workers.dev"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fplatinum.optimizer.workers.dev%2Fstats%2Fvisits%2Fbadge&style=flat-square&color=161616&labelColor=0c0c0c" alt="Website Visits"></a>
+  <a href="https://platinum.optimizer.workers.dev"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fplatinum.optimizer.workers.dev%2Fstats%2Fbadge&style=flat-square&color=161616&labelColor=0c0c0c" alt="Direct and iex Downloads"></a>
+  <a href="https://sourceforge.net/projects/platinum-optimizer/"><img src="https://img.shields.io/sourceforge/dt/platinum-optimizer?style=flat-square&logo=sourceforge&logoColor=c4c4c4&label=SourceForge%20Downloads&color=161616&labelColor=0c0c0c" alt="SourceForge Downloads"></a>
+  <a href="https://discord.com/invite/rMZPgAJvPF"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdiscord.com%2Fapi%2Fv10%2Finvites%2FrMZPgAJvPF%3Fwith_counts%3Dtrue&query=%24.approximate_member_count&suffix=%20members&label=Discord%20Channel&logo=discord&logoColor=c4c4c4&color=161616&labelColor=0c0c0c&style=flat-square" alt="Discord Channel"></a>
 </p>
 
 <p align="center">
