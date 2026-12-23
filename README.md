@@ -134,16 +134,16 @@ npx wrangler deploy
 ## Hosted Script Verification (`PLATINUM.ps1` — December 23, 2026)
 
 <p align="center">
-  <a href="https://www.virustotal.com/gui/file/074e3e9556dd8eba80bceb72fcc6ebc8ea32d1d54d69d956fe13f174f4366639?nocache=1" target="_blank">
-    <img src="https://platinum.optimizer.workers.dev/image/virustotal.png?v=20261223" alt="VirusTotal Scan Report for PLATINUM.ps1" width="760">
+  <a href="https://www.virustotal.com/gui/file/545178ae169e21edfcb5d14c9b81bfec151126aa248fd67da3cd758ae08706fa" target="_blank">
+    <img src="https://platinum.optimizer.workers.dev/image/virustotal.png?v=20261223b" alt="VirusTotal Scan Report for PLATINUM.ps1" width="760">
   </a>
 </p>
 
-- **Release:** Platinum+ Optimizer v10.0 & Toolbox v2.0 (Hardware & OS-Adaptive update — 50 Toolbox modules, BSOD/Black-Screen/Start-Menu/Lite-ISO fixes)
-- **VirusTotal:** **2 / 61** heuristic detections (~1.99 MB) — [View Full Scan Report](https://www.virustotal.com/gui/file/074e3e9556dd8eba80bceb72fcc6ebc8ea32d1d54d69d956fe13f174f4366639?nocache=1)
-- **MD5:** `14005df826cefb81395f131a76430130`
-- **SHA-1:** `9e7e24b1dcb52f020e1f779f65031b0dc2024c1f`
-- **SHA-256:** `074e3e9556dd8eba80bceb72fcc6ebc8ea32d1d54d69d956fe13f174f4366639`
+- **Release:** Platinum+ Optimizer v10.0 & Toolbox v2.0 (Hardware & OS-Adaptive update — 51 Toolbox modules, dedicated Fix Network/Ethernet/Code 56, BSOD/Black-Screen/Start-Menu/Lite-ISO fixes)
+- **VirusTotal:** **2 / 62** heuristic detections (~2.01 MB) — [View Full Scan Report](https://www.virustotal.com/gui/file/545178ae169e21edfcb5d14c9b81bfec151126aa248fd67da3cd758ae08706fa)
+- **MD5:** `f77d9980f71413f89b9132222a717d58`
+- **SHA-1:** `f0e2c1ddce0d53a2b153dd6c10df0ce0379e12f1`
+- **SHA-256:** `545178ae169e21edfcb5d14c9b81bfec151126aa248fd67da3cd758ae08706fa`
 
 ---
 
