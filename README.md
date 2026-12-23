@@ -70,8 +70,8 @@ Official landing page and edge delivery endpoint for **Platinum+ Optimizer v10.0
 | Route | Method | Behavior | Cache |
 |---|---|---|---|
 | `/` and `/index.html` | `GET` / `HEAD` | Serves homepage via `env.ASSETS` and increments the anonymous `visits` counter on browser document navigations (skips `HEAD` and prefetch) | Asset default |
-| `/install`, `/install/`, `/platinum.ps1` | `GET` / `HEAD` | Streams `PLATINUM.ps1` inline (`irm ... \| iex`), strips UTF-8 BOM if present, enforces `301` HTTPS redirect for PowerShell 5.1, increments `inline` counter | `max-age=0, must-revalidate` |
-| `/install?download=1` | `GET` / `HEAD` | Same file as an attachment (`Content-Disposition: attachment`), increments `download` counter | `max-age=0, must-revalidate` |
+| `/install`, `/install/`, `/platinum.ps1` | `GET` / `HEAD` | Streams `PLATINUM.ps1` inline (`irm ... \| iex`), strips UTF-8 BOM for PowerShell 5.1 `iex` compatibility, enforces `301` HTTPS redirect, increments `inline` counter | `max-age=0, must-revalidate` |
+| `/install?download=1` | `GET` / `HEAD` | Serves exact original `PLATINUM.ps1` bytes as an attachment (`Content-Disposition: attachment`) matching the published SHA-256 & VirusTotal report, increments `download` counter | `max-age=0, must-revalidate` |
 | `/stats` | `GET` / `HEAD` | Returns `{ total, inline, download, visits }` JSON (CORS `*`) | `public, max-age=60` |
 | `/stats/badge` | `GET` / `HEAD` | Returns Shields.io v1 endpoint JSON for `Direct / iex` downloads | `public, max-age=300` |
 | `/stats/visits/badge` | `GET` / `HEAD` | Returns Shields.io v1 endpoint JSON for `Website Visits` | `public, max-age=300` |
@@ -128,6 +128,22 @@ npx wrangler deploy
 
 > [!TIP]
 > After deploying, test `/stats`, `/stats/badge`, and `/stats/visits/badge` in your browser before adding the live Shields.io endpoint badges to this README.
+
+---
+
+## Hosted Script Verification (`PLATINUM.ps1` — December 23, 2026)
+
+<p align="center">
+  <a href="https://www.virustotal.com/gui/file/074e3e9556dd8eba80bceb72fcc6ebc8ea32d1d54d69d956fe13f174f4366639?nocache=1" target="_blank">
+    <img src="https://platinum.optimizer.workers.dev/image/virustotal.png?v=20261223" alt="VirusTotal Scan Report for PLATINUM.ps1" width="760">
+  </a>
+</p>
+
+- **Release:** Platinum+ Optimizer v10.0 & Toolbox v2.0 (Hardware & OS-Adaptive update — 50 Toolbox modules, BSOD/Black-Screen/Start-Menu/Lite-ISO fixes)
+- **VirusTotal:** **2 / 61** heuristic detections (~1.99 MB) — [View Full Scan Report](https://www.virustotal.com/gui/file/074e3e9556dd8eba80bceb72fcc6ebc8ea32d1d54d69d956fe13f174f4366639?nocache=1)
+- **MD5:** `14005df826cefb81395f131a76430130`
+- **SHA-1:** `9e7e24b1dcb52f020e1f779f65031b0dc2024c1f`
+- **SHA-256:** `074e3e9556dd8eba80bceb72fcc6ebc8ea32d1d54d69d956fe13f174f4366639`
 
 ---
 
