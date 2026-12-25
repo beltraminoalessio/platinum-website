@@ -130,19 +130,19 @@ npx wrangler deploy
 
 ---
 
-## Hosted Script Verification (`PLATINUM.ps1` — December 23, 2026)
+## Hosted Script Verification (`PLATINUM.ps1` — December 25, 2026)
 
 <p align="center">
-  <a href="https://www.virustotal.com/gui/file/545178ae169e21edfcb5d14c9b81bfec151126aa248fd67da3cd758ae08706fa" target="_blank">
-    <img src="https://platinum.optimizer.workers.dev/image/virustotal.png?v=20261223b" alt="VirusTotal Scan Report for PLATINUM.ps1" width="760">
+  <a href="https://www.virustotal.com/gui/file/e5280b9395f94cd9bcb07b0634b3f67c6931150b108331fa8426b56ad16a3c28" target="_blank">
+    <img src="https://platinum.optimizer.workers.dev/image/virustotal.png?v=20261225" alt="VirusTotal Scan Report for PLATINUM.ps1" width="760">
   </a>
 </p>
 
-- **Release:** Platinum+ Optimizer v10.0 & Toolbox v2.0 (Hardware & OS-Adaptive update — 51 Toolbox modules, dedicated Fix Network/Ethernet/Code 56, BSOD/Black-Screen/Start-Menu/Lite-ISO fixes)
-- **VirusTotal:** **2 / 62** heuristic detections (~2.01 MB) — [View Full Scan Report](https://www.virustotal.com/gui/file/545178ae169e21edfcb5d14c9b81bfec151126aa248fd67da3cd758ae08706fa)
-- **MD5:** `f77d9980f71413f89b9132222a717d58`
-- **SHA-1:** `f0e2c1ddce0d53a2b153dd6c10df0ce0379e12f1`
-- **SHA-256:** `545178ae169e21edfcb5d14c9b81bfec151126aa248fd67da3cd758ae08706fa`
+- **Release:** Platinum+ Optimizer v10.0 & Toolbox v2.0 (Standalone `dism.exe` servicing engine fixing PowerShell 7 MSIX Stage 03/12 COM `0x80040154` hangs, Hardware & OS-Adaptive safety engine, 51 Toolbox modules)
+- **VirusTotal:** **2 / 62** heuristic detections (~2.02 MB) — [View Full Scan Report](https://www.virustotal.com/gui/file/e5280b9395f94cd9bcb07b0634b3f67c6931150b108331fa8426b56ad16a3c28)
+- **MD5:** `ef310a0a30221b9bdb5c185cebefa228`
+- **SHA-1:** `ce549ddb23dd79fafda8ccff8d98892ada890e89`
+- **SHA-256:** `e5280b9395f94cd9bcb07b0634b3f67c6931150b108331fa8426b56ad16a3c28`
 
 ---
 
