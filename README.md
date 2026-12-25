@@ -93,7 +93,6 @@ Official landing page and edge delivery endpoint for **Platinum+ Optimizer v10.0
 ├── tailwind.min.css      # Compiled Tailwind CSS utilities
 ├── script.js             # WebGL shader, GSAP, i18n, modals & showcase logic
 ├── legal-page.js         # Language toggle & consent handling for legal pages
-├── platinum.ps1          # Unified Platinum+ Optimizer v10.0 & Toolbox v2.0 script
 ├── _headers              # Cloudflare security headers (CSP, HSTS, etc.)
 ├── .assetsignore         # Excludes config/source files from public static assets
 ├── wrangler.jsonc        # Cloudflare Workers & Durable Object configuration
